@@ -60,7 +60,7 @@ class Company(models.Model):
     invoice_prefix = models.CharField(max_length=50, default="1/2026")
     vat_rate_default = models.DecimalField(max_digits=5, decimal_places=2, default=23)
 
-    logo = models.ImageField(upload_to="logos/", blank=True, null=True)
+    logo = models.ImageField(upload_to="storage/logos/", blank=True, null=True)
 
     class Meta:
         db_table = "companies"

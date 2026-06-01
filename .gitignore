@@ -1,4 +1,4 @@
-../.venv
+.venv
 .idea
 .vscode
 2026-05-24_invoices-sender.iml
